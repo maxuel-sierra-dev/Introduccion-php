@@ -3,7 +3,7 @@
         'name' => 'php-exercises/testing-environment',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'e10c63a7c600b15e19c23310b5144f284627ab36',
+        'reference' => 'fc5662003ba3c65e137d923ec72cf5f21ee87ce7',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -49,7 +49,7 @@
         'php-exercises/testing-environment' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'e10c63a7c600b15e19c23310b5144f284627ab36',
+            'reference' => 'fc5662003ba3c65e137d923ec72cf5f21ee87ce7',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

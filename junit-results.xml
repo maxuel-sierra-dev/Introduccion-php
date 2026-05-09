@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <testsuites>
-  <testsuite name="Tests\DebuggerTest" file="/workspaces/php-intro/tests/DebuggerTest.php" tests="7" assertions="10" errors="0" failures="0" skipped="0" time="0.179147">
-    <testcase name="testGetVarDumpInteger" file="/workspaces/php-intro/tests/DebuggerTest.php" line="20" class="Tests\DebuggerTest" classname="Tests.DebuggerTest" assertions="1" time="0.143096"/>
-    <testcase name="testGetVarDumpString" file="/workspaces/php-intro/tests/DebuggerTest.php" line="29" class="Tests\DebuggerTest" classname="Tests.DebuggerTest" assertions="1" time="0.000381"/>
-    <testcase name="testGetVarDumpBoolean" file="/workspaces/php-intro/tests/DebuggerTest.php" line="38" class="Tests\DebuggerTest" classname="Tests.DebuggerTest" assertions="2" time="0.000292"/>
-    <testcase name="testGetVarDumpNull" file="/workspaces/php-intro/tests/DebuggerTest.php" line="50" class="Tests\DebuggerTest" classname="Tests.DebuggerTest" assertions="1" time="0.000232"/>
-    <testcase name="testGetVarDumpArray" file="/workspaces/php-intro/tests/DebuggerTest.php" line="59" class="Tests\DebuggerTest" classname="Tests.DebuggerTest" assertions="1" time="0.000187"/>
-    <testcase name="testGetVarDumpFloat" file="/workspaces/php-intro/tests/DebuggerTest.php" line="68" class="Tests\DebuggerTest" classname="Tests.DebuggerTest" assertions="1" time="0.000170"/>
-    <testcase name="testOutputIsCaptured" file="/workspaces/php-intro/tests/DebuggerTest.php" line="77" class="Tests\DebuggerTest" classname="Tests.DebuggerTest" assertions="3" time="0.034788"/>
+  <testsuite name="Tests\DebuggerTest" file="C:\Users\maxwe\OneDrive\Desktop\Introduccion_php\introducci-n-a-php-maxuel-sierra-dev\tests\DebuggerTest.php" tests="7" assertions="10" errors="0" failures="0" skipped="0" time="0.021304">
+    <testcase name="testGetVarDumpInteger" file="C:\Users\maxwe\OneDrive\Desktop\Introduccion_php\introducci-n-a-php-maxuel-sierra-dev\tests\DebuggerTest.php" line="20" class="Tests\DebuggerTest" classname="Tests.DebuggerTest" assertions="1" time="0.015454"/>
+    <testcase name="testGetVarDumpString" file="C:\Users\maxwe\OneDrive\Desktop\Introduccion_php\introducci-n-a-php-maxuel-sierra-dev\tests\DebuggerTest.php" line="29" class="Tests\DebuggerTest" classname="Tests.DebuggerTest" assertions="1" time="0.000303"/>
+    <testcase name="testGetVarDumpBoolean" file="C:\Users\maxwe\OneDrive\Desktop\Introduccion_php\introducci-n-a-php-maxuel-sierra-dev\tests\DebuggerTest.php" line="38" class="Tests\DebuggerTest" classname="Tests.DebuggerTest" assertions="2" time="0.000363"/>
+    <testcase name="testGetVarDumpNull" file="C:\Users\maxwe\OneDrive\Desktop\Introduccion_php\introducci-n-a-php-maxuel-sierra-dev\tests\DebuggerTest.php" line="50" class="Tests\DebuggerTest" classname="Tests.DebuggerTest" assertions="1" time="0.000290"/>
+    <testcase name="testGetVarDumpArray" file="C:\Users\maxwe\OneDrive\Desktop\Introduccion_php\introducci-n-a-php-maxuel-sierra-dev\tests\DebuggerTest.php" line="59" class="Tests\DebuggerTest" classname="Tests.DebuggerTest" assertions="1" time="0.000319"/>
+    <testcase name="testGetVarDumpFloat" file="C:\Users\maxwe\OneDrive\Desktop\Introduccion_php\introducci-n-a-php-maxuel-sierra-dev\tests\DebuggerTest.php" line="68" class="Tests\DebuggerTest" classname="Tests.DebuggerTest" assertions="1" time="0.000228"/>
+    <testcase name="testOutputIsCaptured" file="C:\Users\maxwe\OneDrive\Desktop\Introduccion_php\introducci-n-a-php-maxuel-sierra-dev\tests\DebuggerTest.php" line="77" class="Tests\DebuggerTest" classname="Tests.DebuggerTest" assertions="3" time="0.004347"/>
   </testsuite>
 </testsuites>
