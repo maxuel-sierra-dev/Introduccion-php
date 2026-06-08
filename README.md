@@ -25,4 +25,4 @@ Aprender los fundamentos de PHP y desarrollar una base sólida para el desarroll
 
 ## Autor
 
-MaxuellSierra
+Maxuel Sierra
